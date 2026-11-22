@@ -20,6 +20,11 @@
       "name": "ml",
       "description": "Plan, build, monitor and review production ML systems, following Zinkevich's Rules of Machine Learning.",
       "source": "./plugins-src/ml"
+    },
+    {
+      "name": "egm",
+      "description": "Elephant-Goldfish Model skills from Google: develop ideas with context, review documents with fresh eyes.",
+      "source": "./plugins-src/egm"
     }
   ]
 }

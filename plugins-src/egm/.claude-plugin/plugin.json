@@ -1,0 +1,27 @@
+{
+  "name": "egm",
+  "description": "Google's Elephant-Goldfish Model skills (brainstorm, draft, review, resolve, drift report, bootstrap), vendored from github.com/google/elephant-goldfish-model.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Robin Nicole"
+  },
+  "repository": "https://github.com/robinicole/skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "spec-driven-development",
+    "design-documents",
+    "design-review"
+  ],
+  "agents": [
+    "./.claude-plugin/agents/bootstrap_orchestrator.md",
+    "./.claude-plugin/agents/codebase_details.md",
+    "./.claude-plugin/agents/comprehension.md",
+    "./.claude-plugin/agents/design_critic.md",
+    "./.claude-plugin/agents/implementation_readiness.md",
+    "./.claude-plugin/agents/inventive_catalyst.md",
+    "./.claude-plugin/agents/structural.md",
+    "./.claude-plugin/agents/style.md",
+    "./.claude-plugin/agents/synthesizer.md",
+    "./.claude-plugin/agents/zoom_out.md"
+  ]
+}
