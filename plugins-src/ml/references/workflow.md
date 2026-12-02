@@ -28,12 +28,16 @@ only the data loading.
 
 Ask first which phase the system is in, because the rules differ by phase:
 
-| Phase | Signs | Skill |
-|---|---|---|
-| Before ML | No model yet, maybe a heuristic | `ml-planner` |
-| Phase I | First model, pipeline being built | `ml-first-pipeline`, `ml-monitoring` |
-| Phase II | Pipeline live and tested, metrics still rising | `ml-features`, `ml-error-analysis`, `ml-skew` |
-| Phase III | Gains under about 1% a launch, metrics trade off | `ml-plateau` |
+| Phase | Signs | Skill | Pick it when |
+|---|---|---|---|
+| Before ML | No model yet, maybe a heuristic | `ml-planner` | You are deciding whether to use ML, or what to log and optimize first |
+| Phase I | First model, pipeline being built | `ml-first-pipeline` | You are building the first model and its pipeline |
+| Phase I | First model, pipeline being built | `ml-monitoring` | The model is live and you need freshness tests, export checks or alerts |
+| Phase II | Pipeline live and tested, metrics still rising | `ml-features` | You want the next feature to add or remove |
+| Phase II | Pipeline live and tested, metrics still rising | `ml-error-analysis` | You want to see what the model gets wrong, or compare a new model with the live one |
+| Phase II | Pipeline live and tested, metrics still rising | `ml-skew` | Offline numbers are better than live numbers |
+| Phase III | Gains under about 1% a launch, metrics trade off | `ml-plateau` | Launches stopped helping, or metrics disagree about a launch |
+| Any, with a live system or a design doc | You want a review, or you do not know what is wrong | `ml-auditor` | You want findings, not fixes |
 
 Do not recommend a Phase III move (ensembles, deep models, new data sources) to a
 Phase I system. That is the most common failure this guide exists to stop.

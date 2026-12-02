@@ -24,6 +24,7 @@ because the right move depends on it. Skills share one project folder,
 
 | Skill | Rules | Use it to |
 |---|---|---|
+| `/ml:ml` | - | Start here: works out the phase and hands off to the right skill |
 | `/ml:ml-planner` | 1-3, 12, 13 | Decide whether to use ML, ship a heuristic, log metrics, choose the first objective |
 | `/ml:ml-first-pipeline` | 4-7, 14, 15 | Simple first model, infrastructure tests, heuristics as features, policy layer |
 | `/ml:ml-monitoring` | 8-11 | Freshness, checks before export, silent failures, feature owners |

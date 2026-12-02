@@ -1,7 +1,7 @@
 {
   "name": "ml",
   "description": "Plan, build, monitor and review production machine learning systems, following Martin Zinkevich's Rules of Machine Learning.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Robin Nicole"
   },

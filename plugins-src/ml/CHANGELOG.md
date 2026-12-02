@@ -2,6 +2,15 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: semantic.
 
+## [0.2.0] - 2026-12-02
+
+### Added
+
+- `/ml:ml`, a user-invoked router that works out the phase and hands off to the
+  right skill.
+- `references/workflow.md`: a "Pick it when" column and an `ml-auditor` row in the
+  phase table.
+
 ## [0.1.0] - 2026-10-22
 
 ### Added
