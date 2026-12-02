@@ -36,7 +36,7 @@ Each folder in `plugins-src/` is a plugin listed in `.claude-plugin/marketplace.
 
 | Plugin | Skills |
 |---|---|
-| `core` | `ponytail` (plus `-audit`, `-review`, `-debt`, `-gain`, `-help`), `no-ai-slop`, `karpathy-guidelines`, `writing-great-skills`, `asd-ste100`, `i-have-adhd`, see `plugins-src/core/README.md` |
+| `core` | `ponytail` (plus `-audit`, `-review`, `-debt`, `-gain`, `-help`), `no-ai-slop`, `karpathy-guidelines`, `writing-great-skills`, `commit`, `asd-ste100`, `i-have-adhd`, see `plugins-src/core/README.md` |
 | `forecasting` | `forecast-planner`, `-explore`, `-baselines`, `-regression`, `-ets`, `-arima`, `-dynamic-regression`, `-hierarchical`, `-advanced`, `-practical`, `-judgmental`, `-auditor`, `-report`, `-exercises`, see `plugins-src/forecasting/README.md` |
 | `ml` | `ml-planner`, `-first-pipeline`, `-monitoring`, `-features`, `-error-analysis`, `-skew`, `-plateau`, `-auditor`, see `plugins-src/ml/README.md` |
 | `egm` | `egm-brainstorm`, `-draft`, `-review`, `-review-loop`, `-resolve`, `-drift-report`, `-bootstrap`, `-lite`, vendored from google/elephant-goldfish-model |

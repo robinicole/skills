@@ -8,6 +8,7 @@ General skills I use in every project. Invoke as `/core:<name>`.
 |---|---|---|
 | `karpathy-guidelines` | Guards the usual LLM coding failure modes | mine |
 | `writing-great-skills` | How to write a skill that behaves predictably | mine |
+| `commit` | Commits the current changes in the repo's message style, with no Claude co-author line | mine |
 | `asd-ste100` | Rewrites text in Simplified Technical English so an agent cannot misread it | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) @ `32511c6` (MIT) |
 | `i-have-adhd` | Shapes output for an ADHD reader: next action first, numbered steps, no tangents | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) @ `1ecea19` (MIT) |
 | `no-ai-slop` | Edits drafts to sound human, or flags AI-slop patterns | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) @ `000650b` (MIT) |
